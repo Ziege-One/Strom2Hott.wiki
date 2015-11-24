@@ -30,15 +30,15 @@ Strom2HoTT Sensor kann Strom und Spannung an Zwei Analogen Eingängen (A0/1) Mes
 
 ## Schaltplan
 
-alt tag
+![]( strom2hott/Docu/Strom2HoTT.jpg )
 
 ## Seiten
 
-alt tag
+![]( strom2hott/Docu/Strom2HoTT_Seite_1.jpg )
 
 Hier können die Alarme ein bzw aus geschaltet werden Die Alarmwerte für min Spannung und Max Verbrauchte Kapazität eingestellt werden. Das Interval der Alarmierung alle X Sekunden
 
-alt tag
+![]( strom2hott/Docu/Strom2HoTT_Seite_2.jpg )
 
 Das Kalibriermenü (Analogeingänge 0-5V sind 0-1023 Digit => 1 Digit = 4,88mV) OFF -> Nullpunkt hier können die Digits für den Nullpunkt eingestellt werden ( 0 = 0mV; 1 Digit = 4,88mV usw) COEF -> Ist der Messbereich Strom bzw Spannung pro Digit in /10mV ( 485 = 48,5mV pro Digit)
 

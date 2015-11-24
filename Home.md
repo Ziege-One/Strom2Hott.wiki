@@ -29,7 +29,7 @@ Strom2HoTT Sensor kann Strom und Spannung an Zwei Analogen Eingängen (A0/1) Mes
     Stromsensor z.B Amp Stomsensor oder ACS758LCB HAL-Stromsensor 50A 100A
 
 ## Schaltplan
-![Strom2HoTT](https://github.com/Ziege-One/strom2hott/Docu/Strom2HoTT.jpg)
+![](http://github.com/Ziege-One/strom2hott/Docu/Strom2HoTT.jpg)
 
 ## Seiten
 

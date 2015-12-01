@@ -14,7 +14,7 @@ Strom2HoTT Sensor kann Strom und Spannung an Zwei Analogen Eingängen (A0/1) Mes
 
     Zusatzanzeigen Interne Spannung und Temperatur vom Arduino Mini Pro
 
-    Geplante Funktion: Max Strom Min/Max Spannung.
+    Max Strom Min Spannung über ESC Sensor
 
 ## Stückliste:
 
